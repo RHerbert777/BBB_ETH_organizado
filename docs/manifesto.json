@@ -1,0 +1,713 @@
+{
+  "perfil": "BBB_ETH/minimo, ARM Cortex-A8; nenhuma traducao/refatoracao de C/Assembly",
+  "origem": "/home/herbert/Documentos/OCLM2/BBB_ETH (Cópia)",
+  "compilador": "arm-none-eabi-gcc (15:13.2.rel1-2) 13.2.1 20231009",
+  "app_preexistente_na_origem": {
+    "bytes": 21312,
+    "sha256": "97c3cfdd5dd27b833ef151a413e7a67662212c0fb5a9e3ca71bd4a21ced0a62d"
+  },
+  "app_base_recompilado": {
+    "bytes": 21312,
+    "sha256": "97c3cfdd5dd27b833ef151a413e7a67662212c0fb5a9e3ca71bd4a21ced0a62d"
+  },
+  "app_organizado": {
+    "bytes": 21312,
+    "sha256": "97c3cfdd5dd27b833ef151a413e7a67662212c0fb5a9e3ca71bd4a21ced0a62d"
+  },
+  "binarios_identicos": true,
+  "arquivos": [
+    {
+      "origem": "drivers/eth.s",
+      "destino": "drivers/eth.s",
+      "papel": "Unidade compilada",
+      "sha256_origem": "00441ea52a58a97db3fc788f0d8b70dfe515a413af8fbb4578b8a77b5428c8f8",
+      "sha256_destino": "00441ea52a58a97db3fc788f0d8b70dfe515a413af8fbb4578b8a77b5428c8f8"
+    },
+    {
+      "origem": "drivers_C/eth_hwif.c",
+      "destino": "drivers_C/eth_hwif.c",
+      "papel": "Unidade compilada",
+      "sha256_origem": "c3df1f3f25091dda4a9cab54ec6ca611172acf9b402f20822081793fb52eab43",
+      "sha256_destino": "c3df1f3f25091dda4a9cab54ec6ca611172acf9b402f20822081793fb52eab43"
+    },
+    {
+      "origem": "drivers_C/include/bbb_main.h",
+      "destino": "drivers_C/include/bbb_main.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "1e9bcb58a71c43ea492e7c0f373f029849a5be9d3751e2559831d979bf041b2c",
+      "sha256_destino": "1e9bcb58a71c43ea492e7c0f373f029849a5be9d3751e2559831d979bf041b2c"
+    },
+    {
+      "origem": "drivers_C/include/beaglebone.h",
+      "destino": "drivers_C/include/beaglebone.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "6ccf9e6cf100dcb03f92d68462d6a6eb13cede65f5afcd4f08e18b94d636936b",
+      "sha256_destino": "6ccf9e6cf100dcb03f92d68462d6a6eb13cede65f5afcd4f08e18b94d636936b"
+    },
+    {
+      "origem": "drivers_C/include/eth_hwif.h",
+      "destino": "drivers_C/include/eth_hwif.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "cacf42cca42097d185b229b825709889c3079d4bc52d259d31084fea81e7cf65",
+      "sha256_destino": "cacf42cca42097d185b229b825709889c3079d4bc52d259d31084fea81e7cf65"
+    },
+    {
+      "origem": "drivers_C/include/hw_cm_per.h",
+      "destino": "drivers_C/include/hw_cm_per.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "efc645f3f113714d62115e0e554f18c3afe1c0606e3e3309f17b4ac9d472be87",
+      "sha256_destino": "efc645f3f113714d62115e0e554f18c3afe1c0606e3e3309f17b4ac9d472be87"
+    },
+    {
+      "origem": "drivers_C/include/hw_control_AM335x.h",
+      "destino": "drivers_C/include/hw_control_AM335x.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "f88f5fd0ec2aec0d08b3a56969e1eca7823fa7ec18769ccdf1e6cbfbf98a7d29",
+      "sha256_destino": "f88f5fd0ec2aec0d08b3a56969e1eca7823fa7ec18769ccdf1e6cbfbf98a7d29"
+    },
+    {
+      "origem": "drivers_C/include/hw_cpsw_ale.h",
+      "destino": "drivers_C/include/hw_cpsw_ale.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "768d0256f95cb801e913c45586a71221d7f2f0f7bf2ef267af2ffcae744acaee",
+      "sha256_destino": "768d0256f95cb801e913c45586a71221d7f2f0f7bf2ef267af2ffcae744acaee"
+    },
+    {
+      "origem": "drivers_C/include/hw_cpsw_cpdma.h",
+      "destino": "drivers_C/include/hw_cpsw_cpdma.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "44b65efb7dea2173be5da2448d35c762e3cc2a2c46d7a54cf38205290f81d7fe",
+      "sha256_destino": "44b65efb7dea2173be5da2448d35c762e3cc2a2c46d7a54cf38205290f81d7fe"
+    },
+    {
+      "origem": "drivers_C/include/hw_cpsw_port.h",
+      "destino": "drivers_C/include/hw_cpsw_port.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "cda14b43c1069d29343ed2d6956299784f157720a99a4e3ce860111ddea0e1b3",
+      "sha256_destino": "cda14b43c1069d29343ed2d6956299784f157720a99a4e3ce860111ddea0e1b3"
+    },
+    {
+      "origem": "drivers_C/include/hw_cpsw_sl.h",
+      "destino": "drivers_C/include/hw_cpsw_sl.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "07478c43878bff8ac903a064fee36991e44224d057042b452211ed994c846c98",
+      "sha256_destino": "07478c43878bff8ac903a064fee36991e44224d057042b452211ed994c846c98"
+    },
+    {
+      "origem": "drivers_C/include/hw_cpsw_ss.h",
+      "destino": "drivers_C/include/hw_cpsw_ss.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "904444bae9395179fea75a163b78674b92a2599ce1a5007bda4bfa031e29b033",
+      "sha256_destino": "904444bae9395179fea75a163b78674b92a2599ce1a5007bda4bfa031e29b033"
+    },
+    {
+      "origem": "drivers_C/include/hw_cpsw_wr.h",
+      "destino": "drivers_C/include/hw_cpsw_wr.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "b4917f02e96615d812ff0fddbeeb6de5cb6d01678edbdb49c607ccda7491722b",
+      "sha256_destino": "b4917f02e96615d812ff0fddbeeb6de5cb6d01678edbdb49c607ccda7491722b"
+    },
+    {
+      "origem": "drivers_C/include/hw_intc.h",
+      "destino": "drivers_C/include/hw_intc.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "05e877342e50c180e8a688e2f4e676b261b991644f45c84131e46ec4f9ad96e9",
+      "sha256_destino": "05e877342e50c180e8a688e2f4e676b261b991644f45c84131e46ec4f9ad96e9"
+    },
+    {
+      "origem": "drivers_C/include/hw_mdio.h",
+      "destino": "drivers_C/include/hw_mdio.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "fa25ae47790162dc80f448937e2562d9c7a8b9e7e4c2e23e87b979ea4c5f750e",
+      "sha256_destino": "fa25ae47790162dc80f448937e2562d9c7a8b9e7e4c2e23e87b979ea4c5f750e"
+    },
+    {
+      "origem": "drivers_C/include/hw_types.h",
+      "destino": "drivers_C/include/hw_types.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "5e94cb473ea5d87665b8150269480477e4017ac19bb7ee3d571a1552bb4bf446",
+      "sha256_destino": "5e94cb473ea5d87665b8150269480477e4017ac19bb7ee3d571a1552bb4bf446"
+    },
+    {
+      "origem": "drivers_C/include/interrupt.h",
+      "destino": "drivers_C/include/interrupt.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "0ed3963296707c8847843d5c48cb6de29f82bca9243910f59ef16df822534dd5",
+      "sha256_destino": "0ed3963296707c8847843d5c48cb6de29f82bca9243910f59ef16df822534dd5"
+    },
+    {
+      "origem": "drivers_C/include/mdio.h",
+      "destino": "drivers_C/include/mdio.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "51d21dd98d585cd8bc27ce93a86d99696e539b0056fe239ce08d74b923a0b0fb",
+      "sha256_destino": "51d21dd98d585cd8bc27ce93a86d99696e539b0056fe239ce08d74b923a0b0fb"
+    },
+    {
+      "origem": "drivers_C/include/phy.h",
+      "destino": "drivers_C/include/phy.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "59cd2d2cee55e15358bbc5a212119236127a8885eb8acf2bf4b6bf552fda8a27",
+      "sha256_destino": "59cd2d2cee55e15358bbc5a212119236127a8885eb8acf2bf4b6bf552fda8a27"
+    },
+    {
+      "origem": "lwip/ports/cpsw/include/arch/cc.h",
+      "destino": "lwip/ports/cpsw/include/arch/cc.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "95919e0cb5d6c7bdc01c056e9ed2ed2b12acf2dfbcc9b27db678fe0184fcf64e",
+      "sha256_destino": "95919e0cb5d6c7bdc01c056e9ed2ed2b12acf2dfbcc9b27db678fe0184fcf64e"
+    },
+    {
+      "origem": "lwip/ports/cpsw/include/arch/perf.h",
+      "destino": "lwip/ports/cpsw/include/arch/perf.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "07efe8c113ed179b9fb58e3a8d2afc7a82785f6c88c3f7ca3b7d9fb1e1dc2825",
+      "sha256_destino": "07efe8c113ed179b9fb58e3a8d2afc7a82785f6c88c3f7ca3b7d9fb1e1dc2825"
+    },
+    {
+      "origem": "lwip/ports/cpsw/include/lwiplib.h",
+      "destino": "lwip/ports/cpsw/include/lwiplib.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "a7f0f18fdfa994229c9fbbbe6acbe5ed5f9a01a3a33817475368160e5de22a5f",
+      "sha256_destino": "a7f0f18fdfa994229c9fbbbe6acbe5ed5f9a01a3a33817475368160e5de22a5f"
+    },
+    {
+      "origem": "lwip/ports/cpsw/include/netif/cpswif.h",
+      "destino": "lwip/ports/cpsw/include/netif/cpswif.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "500b10b80a451a1b6709d5280e7b29b931fa728c42133dc7a85a637b516fc932",
+      "sha256_destino": "500b10b80a451a1b6709d5280e7b29b931fa728c42133dc7a85a637b516fc932"
+    },
+    {
+      "origem": "lwip/src/core/def.c",
+      "destino": "lwip/src/core/def.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "a1722556d90bf02d2a7dccd96b7a7a54eef5e32010aaf1781c0b8035ba316046",
+      "sha256_destino": "a1722556d90bf02d2a7dccd96b7a7a54eef5e32010aaf1781c0b8035ba316046"
+    },
+    {
+      "origem": "lwip/src/core/init.c",
+      "destino": "lwip/src/core/init.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "b4023aeeb1276a855b64ed1e546e0ff73fa3860d6b247126bda3727e0459e6dc",
+      "sha256_destino": "b4023aeeb1276a855b64ed1e546e0ff73fa3860d6b247126bda3727e0459e6dc"
+    },
+    {
+      "origem": "lwip/src/core/ipv4/icmp.c",
+      "destino": "lwip/src/core/ipv4/icmp.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "2503e9f4598c0c44d735b8a733b5d0d3f2f2cb41001f590e2e3ba168909c9ac6",
+      "sha256_destino": "2503e9f4598c0c44d735b8a733b5d0d3f2f2cb41001f590e2e3ba168909c9ac6"
+    },
+    {
+      "origem": "lwip/src/core/ipv4/inet.c",
+      "destino": "lwip/src/core/ipv4/inet.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "ec9a9798f657a1702a4a21d7f5f9ed1ca9d069d550236a99184deff07a79afbe",
+      "sha256_destino": "ec9a9798f657a1702a4a21d7f5f9ed1ca9d069d550236a99184deff07a79afbe"
+    },
+    {
+      "origem": "lwip/src/core/ipv4/inet_chksum.c",
+      "destino": "lwip/src/core/ipv4/inet_chksum.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "4f0cb87642a37c4b0da21d8e77b81339f4e1f6987d290087be6d644621f9bef2",
+      "sha256_destino": "4f0cb87642a37c4b0da21d8e77b81339f4e1f6987d290087be6d644621f9bef2"
+    },
+    {
+      "origem": "lwip/src/core/ipv4/ip.c",
+      "destino": "lwip/src/core/ipv4/ip.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "505041f00c1aa5f402ff0b24120f3b6470e9992bccd5616c3e837132420452cc",
+      "sha256_destino": "505041f00c1aa5f402ff0b24120f3b6470e9992bccd5616c3e837132420452cc"
+    },
+    {
+      "origem": "lwip/src/core/ipv4/ip_addr.c",
+      "destino": "lwip/src/core/ipv4/ip_addr.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "48e9f146e2798de1871291b2ac5921f2f01a870d18b9d4489bf6ae27c950fe52",
+      "sha256_destino": "48e9f146e2798de1871291b2ac5921f2f01a870d18b9d4489bf6ae27c950fe52"
+    },
+    {
+      "origem": "lwip/src/core/mem.c",
+      "destino": "lwip/src/core/mem.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "bce9cea9e6398127f25c6f55fd5c10bcea735c74fd175462f38d742f8d519c01",
+      "sha256_destino": "bce9cea9e6398127f25c6f55fd5c10bcea735c74fd175462f38d742f8d519c01"
+    },
+    {
+      "origem": "lwip/src/core/memp.c",
+      "destino": "lwip/src/core/memp.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "d10f6e1be3569f065d8390872b9dda6bab0911082c7e8ab6225eb3d82cf1657c",
+      "sha256_destino": "d10f6e1be3569f065d8390872b9dda6bab0911082c7e8ab6225eb3d82cf1657c"
+    },
+    {
+      "origem": "lwip/src/core/netif.c",
+      "destino": "lwip/src/core/netif.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "d9c3bdaf65ab843b9feb568d4697911a049a779e55a5df2e153eb880a4a3f234",
+      "sha256_destino": "d9c3bdaf65ab843b9feb568d4697911a049a779e55a5df2e153eb880a4a3f234"
+    },
+    {
+      "origem": "lwip/src/core/pbuf.c",
+      "destino": "lwip/src/core/pbuf.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "b5f15766565c951fe3bced595c46c016eac622f66bc0f75645e8d6491d81fdfc",
+      "sha256_destino": "b5f15766565c951fe3bced595c46c016eac622f66bc0f75645e8d6491d81fdfc"
+    },
+    {
+      "origem": "lwip/src/core/udp.c",
+      "destino": "lwip/src/core/udp.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "74f727bebff1b15723f71ad3408a1de6002c180a0d398ba9aeaec4b05f86ba21",
+      "sha256_destino": "74f727bebff1b15723f71ad3408a1de6002c180a0d398ba9aeaec4b05f86ba21"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/autoip.h",
+      "destino": "lwip/src/include/ipv4/lwip/autoip.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "71565366f3d2874849fe33071f11d68fd4037459da47f539779e03818655019c",
+      "sha256_destino": "71565366f3d2874849fe33071f11d68fd4037459da47f539779e03818655019c"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/icmp.h",
+      "destino": "lwip/src/include/ipv4/lwip/icmp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "4b026bd17924c450bca26ea147d5ed539692cfa8395be5f4a2307c30e80ce2c8",
+      "sha256_destino": "4b026bd17924c450bca26ea147d5ed539692cfa8395be5f4a2307c30e80ce2c8"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/igmp.h",
+      "destino": "lwip/src/include/ipv4/lwip/igmp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "96b89d92ad2e931fa18fed7746d7bd987564d13d9db79f2407d99d799d27bb94",
+      "sha256_destino": "96b89d92ad2e931fa18fed7746d7bd987564d13d9db79f2407d99d799d27bb94"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/inet.h",
+      "destino": "lwip/src/include/ipv4/lwip/inet.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "dd5000d7b6cebba25dbcc1db54a1b67abc4268e1451bdd0ab1fd3db03277a591",
+      "sha256_destino": "dd5000d7b6cebba25dbcc1db54a1b67abc4268e1451bdd0ab1fd3db03277a591"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/inet_chksum.h",
+      "destino": "lwip/src/include/ipv4/lwip/inet_chksum.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "d6ed63b827c8c1743b47161e7e1480ed62263090bac5b12721095e0ab19aa1d0",
+      "sha256_destino": "d6ed63b827c8c1743b47161e7e1480ed62263090bac5b12721095e0ab19aa1d0"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/ip.h",
+      "destino": "lwip/src/include/ipv4/lwip/ip.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "72ff64015cd4acb7036ffeca418051983477d189630bda58a3c24f049a06478c",
+      "sha256_destino": "72ff64015cd4acb7036ffeca418051983477d189630bda58a3c24f049a06478c"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/ip_addr.h",
+      "destino": "lwip/src/include/ipv4/lwip/ip_addr.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "733c6b0b515b7cefe5e31726e45917b3d71b5a5838162c2494c6d9581836eadd",
+      "sha256_destino": "733c6b0b515b7cefe5e31726e45917b3d71b5a5838162c2494c6d9581836eadd"
+    },
+    {
+      "origem": "lwip/src/include/ipv4/lwip/ip_frag.h",
+      "destino": "lwip/src/include/ipv4/lwip/ip_frag.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "d6540c9662a0d50871ae9391438e010ed6498a16df333f1a4a6e6cd841afd7cf",
+      "sha256_destino": "d6540c9662a0d50871ae9391438e010ed6498a16df333f1a4a6e6cd841afd7cf"
+    },
+    {
+      "origem": "lwip/src/include/lwip/api.h",
+      "destino": "lwip/src/include/lwip/api.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "4af8ef426d0da27f17ce07e6f5339c051365a4b2ced974a8c79314503d070213",
+      "sha256_destino": "4af8ef426d0da27f17ce07e6f5339c051365a4b2ced974a8c79314503d070213"
+    },
+    {
+      "origem": "lwip/src/include/lwip/api_msg.h",
+      "destino": "lwip/src/include/lwip/api_msg.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "0d3d8c4914526848f6d8fc10733e201cd96ef92023ac0d19463e3172cce8f310",
+      "sha256_destino": "0d3d8c4914526848f6d8fc10733e201cd96ef92023ac0d19463e3172cce8f310"
+    },
+    {
+      "origem": "lwip/src/include/lwip/arch.h",
+      "destino": "lwip/src/include/lwip/arch.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "ee8b2e5e2486b710060e5feaaf8ea07d3e5d5692c00b39c97f585d1b4c998ba5",
+      "sha256_destino": "ee8b2e5e2486b710060e5feaaf8ea07d3e5d5692c00b39c97f585d1b4c998ba5"
+    },
+    {
+      "origem": "lwip/src/include/lwip/debug.h",
+      "destino": "lwip/src/include/lwip/debug.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "7426a30e4d12fde73adf18fee0336085c55bcdc8e6f7392e7b8ff5f12cb7c2ca",
+      "sha256_destino": "7426a30e4d12fde73adf18fee0336085c55bcdc8e6f7392e7b8ff5f12cb7c2ca"
+    },
+    {
+      "origem": "lwip/src/include/lwip/def.h",
+      "destino": "lwip/src/include/lwip/def.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "93f7bd96afc369eb86420a62040c47715d0e9b588d03c51cd1ab53da713f0722",
+      "sha256_destino": "93f7bd96afc369eb86420a62040c47715d0e9b588d03c51cd1ab53da713f0722"
+    },
+    {
+      "origem": "lwip/src/include/lwip/dhcp.h",
+      "destino": "lwip/src/include/lwip/dhcp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "27e62c1ca058470831310f8d65a3feda978ff36d2ff4d1ecd2ddb120540bc4b1",
+      "sha256_destino": "27e62c1ca058470831310f8d65a3feda978ff36d2ff4d1ecd2ddb120540bc4b1"
+    },
+    {
+      "origem": "lwip/src/include/lwip/dns.h",
+      "destino": "lwip/src/include/lwip/dns.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "541b1e406660570533ccdfdc5c7fe65cd2b522832dac234a429e5aad7dd416da",
+      "sha256_destino": "541b1e406660570533ccdfdc5c7fe65cd2b522832dac234a429e5aad7dd416da"
+    },
+    {
+      "origem": "lwip/src/include/lwip/err.h",
+      "destino": "lwip/src/include/lwip/err.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "deb0b130bde3f8010ec686adfa23590d444a66a87a2b3fb2c44719cc4a284d6f",
+      "sha256_destino": "deb0b130bde3f8010ec686adfa23590d444a66a87a2b3fb2c44719cc4a284d6f"
+    },
+    {
+      "origem": "lwip/src/include/lwip/init.h",
+      "destino": "lwip/src/include/lwip/init.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "423057a831f7c8e5dd66029d8ca5523084cb38b4a0ce0beee1819d0ee9e0681e",
+      "sha256_destino": "423057a831f7c8e5dd66029d8ca5523084cb38b4a0ce0beee1819d0ee9e0681e"
+    },
+    {
+      "origem": "lwip/src/include/lwip/lwipopts.h",
+      "destino": "lwip/src/include/lwip/lwipopts.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "02a2de21248db58f4a364f9effffdd78b782f4d6e19cca3f80ced408c5273fdf",
+      "sha256_destino": "02a2de21248db58f4a364f9effffdd78b782f4d6e19cca3f80ced408c5273fdf"
+    },
+    {
+      "origem": "lwip/src/include/lwip/mem.h",
+      "destino": "lwip/src/include/lwip/mem.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "cf495a3ef2e5756fd20ea53d76099a65906a7d5c024c44f58b321e2f8c06d171",
+      "sha256_destino": "cf495a3ef2e5756fd20ea53d76099a65906a7d5c024c44f58b321e2f8c06d171"
+    },
+    {
+      "origem": "lwip/src/include/lwip/memp.h",
+      "destino": "lwip/src/include/lwip/memp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "5865a305e2034c7c6a0ee4ae6c95cfdb67c285da4663358af2c985c99a04022e",
+      "sha256_destino": "5865a305e2034c7c6a0ee4ae6c95cfdb67c285da4663358af2c985c99a04022e"
+    },
+    {
+      "origem": "lwip/src/include/lwip/memp_std.h",
+      "destino": "lwip/src/include/lwip/memp_std.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "51953b45b0310d075cfd7fdfdbfa747e44fb7ece51a6cdc7129e6fbc30021be7",
+      "sha256_destino": "51953b45b0310d075cfd7fdfdbfa747e44fb7ece51a6cdc7129e6fbc30021be7"
+    },
+    {
+      "origem": "lwip/src/include/lwip/netif.h",
+      "destino": "lwip/src/include/lwip/netif.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "5a1782be52a805ae70514bf1f310b8c3b6a54b7c9aa93cb60ec91dcbc62b62d8",
+      "sha256_destino": "5a1782be52a805ae70514bf1f310b8c3b6a54b7c9aa93cb60ec91dcbc62b62d8"
+    },
+    {
+      "origem": "lwip/src/include/lwip/netifapi.h",
+      "destino": "lwip/src/include/lwip/netifapi.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "c0a82e7f15df1baf4db1e05809aa002bf7142793573d1eebc0abe1425b354713",
+      "sha256_destino": "c0a82e7f15df1baf4db1e05809aa002bf7142793573d1eebc0abe1425b354713"
+    },
+    {
+      "origem": "lwip/src/include/lwip/opt.h",
+      "destino": "lwip/src/include/lwip/opt.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "167b197d866cf718ef5fc80bcffc2521ce1abecb0bbc8d9eddc78c69f3a7e08a",
+      "sha256_destino": "167b197d866cf718ef5fc80bcffc2521ce1abecb0bbc8d9eddc78c69f3a7e08a"
+    },
+    {
+      "origem": "lwip/src/include/lwip/pbuf.h",
+      "destino": "lwip/src/include/lwip/pbuf.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "184065bf9ebd277538841be8b5181aeb18769c3977552c2c5221ab5166041c77",
+      "sha256_destino": "184065bf9ebd277538841be8b5181aeb18769c3977552c2c5221ab5166041c77"
+    },
+    {
+      "origem": "lwip/src/include/lwip/raw.h",
+      "destino": "lwip/src/include/lwip/raw.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "b1ad9ec19d20cbd853408e8f2c1374c53840e464f1c83daeb750c9fe7103573e",
+      "sha256_destino": "b1ad9ec19d20cbd853408e8f2c1374c53840e464f1c83daeb750c9fe7103573e"
+    },
+    {
+      "origem": "lwip/src/include/lwip/snmp.h",
+      "destino": "lwip/src/include/lwip/snmp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "7dea3b11faffe236ef537c72fbc46fb8fd2b954afa19b63786e499ceaeeb1f7c",
+      "sha256_destino": "7dea3b11faffe236ef537c72fbc46fb8fd2b954afa19b63786e499ceaeeb1f7c"
+    },
+    {
+      "origem": "lwip/src/include/lwip/snmp_msg.h",
+      "destino": "lwip/src/include/lwip/snmp_msg.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "8538e905ea704575505a6cb4bd66bbd7d05b089b4cb09fbc3b09ff3b6cc6ae63",
+      "sha256_destino": "8538e905ea704575505a6cb4bd66bbd7d05b089b4cb09fbc3b09ff3b6cc6ae63"
+    },
+    {
+      "origem": "lwip/src/include/lwip/snmp_structs.h",
+      "destino": "lwip/src/include/lwip/snmp_structs.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "4eb73dc86a32a45c81d628c26985c092ff3553ce5f5415f8e70fe13cd7c6e764",
+      "sha256_destino": "4eb73dc86a32a45c81d628c26985c092ff3553ce5f5415f8e70fe13cd7c6e764"
+    },
+    {
+      "origem": "lwip/src/include/lwip/sockets.h",
+      "destino": "lwip/src/include/lwip/sockets.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "681f75ffdf2b84bb259c131875dfccb83a2455fc73ec8d8ad071674e41c0df09",
+      "sha256_destino": "681f75ffdf2b84bb259c131875dfccb83a2455fc73ec8d8ad071674e41c0df09"
+    },
+    {
+      "origem": "lwip/src/include/lwip/stats.h",
+      "destino": "lwip/src/include/lwip/stats.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "09c086e4be11287ab44f23087706a68f0672f03c07fd2ef99e6acfd16a7852f2",
+      "sha256_destino": "09c086e4be11287ab44f23087706a68f0672f03c07fd2ef99e6acfd16a7852f2"
+    },
+    {
+      "origem": "lwip/src/include/lwip/sys.h",
+      "destino": "lwip/src/include/lwip/sys.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "35ea4a4177f82c3cf0dc785363cd192b094b191603d83c8ce1cbce2dbee87b8a",
+      "sha256_destino": "35ea4a4177f82c3cf0dc785363cd192b094b191603d83c8ce1cbce2dbee87b8a"
+    },
+    {
+      "origem": "lwip/src/include/lwip/tcp.h",
+      "destino": "lwip/src/include/lwip/tcp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "031d6c1dfae6a157c8b9a96950b79c73bd5376f67df4ea39b8959cfa2e8f05c3",
+      "sha256_destino": "031d6c1dfae6a157c8b9a96950b79c73bd5376f67df4ea39b8959cfa2e8f05c3"
+    },
+    {
+      "origem": "lwip/src/include/lwip/tcp_impl.h",
+      "destino": "lwip/src/include/lwip/tcp_impl.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "50b873542c0e2e171c0f2e8a880ea8dde257638213da69cd0faa179913efadc1",
+      "sha256_destino": "50b873542c0e2e171c0f2e8a880ea8dde257638213da69cd0faa179913efadc1"
+    },
+    {
+      "origem": "lwip/src/include/lwip/tcpip.h",
+      "destino": "lwip/src/include/lwip/tcpip.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "ed0bb3ea62e55526c5ce269722b74258f7ed3df8b07fa0a9c61662a1f9be8800",
+      "sha256_destino": "ed0bb3ea62e55526c5ce269722b74258f7ed3df8b07fa0a9c61662a1f9be8800"
+    },
+    {
+      "origem": "lwip/src/include/lwip/timers.h",
+      "destino": "lwip/src/include/lwip/timers.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "213dbb6f5bae2f941b31bb5097251b485498a9d9b915779473ba180df38405ff",
+      "sha256_destino": "213dbb6f5bae2f941b31bb5097251b485498a9d9b915779473ba180df38405ff"
+    },
+    {
+      "origem": "lwip/src/include/lwip/udp.h",
+      "destino": "lwip/src/include/lwip/udp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "3dd5e88397f81892b7476bc2e147d6d5d4b588a5bfdcc860804fd89e8867dce1",
+      "sha256_destino": "3dd5e88397f81892b7476bc2e147d6d5d4b588a5bfdcc860804fd89e8867dce1"
+    },
+    {
+      "origem": "lwip/src/include/netif/etharp.h",
+      "destino": "lwip/src/include/netif/etharp.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "c830572ddfe942f22671da24067e690ee5088102cd92eaff7bab50cc5fc129a8",
+      "sha256_destino": "c830572ddfe942f22671da24067e690ee5088102cd92eaff7bab50cc5fc129a8"
+    },
+    {
+      "origem": "lwip/src/include/netif/ppp_oe.h",
+      "destino": "lwip/src/include/netif/ppp_oe.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "89a7f5d595449d0e86bcb23e5906bd2afa4f1c1eef8fd928fe4f0be2620089e4",
+      "sha256_destino": "89a7f5d595449d0e86bcb23e5906bd2afa4f1c1eef8fd928fe4f0be2620089e4"
+    },
+    {
+      "origem": "lwip/src/netif/etharp.c",
+      "destino": "lwip/src/netif/etharp.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "ff97b8552fba9ca5a1d0d5b419aabf4550cdbdcb4c9082cf9c0807b9274eee22",
+      "sha256_destino": "ff97b8552fba9ca5a1d0d5b419aabf4550cdbdcb4c9082cf9c0807b9274eee22"
+    },
+    {
+      "origem": "minimo/COPYING.GPL3",
+      "destino": "docs/COPYING.GPL3",
+      "papel": "Auxiliar ou licenca preservada",
+      "sha256_origem": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "sha256_destino": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "origem": "minimo/COPYING.RUNTIME",
+      "destino": "docs/COPYING.RUNTIME",
+      "papel": "Auxiliar ou licenca preservada",
+      "sha256_origem": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+      "sha256_destino": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+    },
+    {
+      "origem": "minimo/LICENCAS.txt",
+      "destino": "docs/LICENCAS.txt",
+      "papel": "Auxiliar ou licenca preservada",
+      "sha256_origem": "d55022154e7065b465a0a65bcd6f18ba71bee7d7b2f1e6ee47a505c83cf7f284",
+      "sha256_destino": "d55022154e7065b465a0a65bcd6f18ba71bee7d7b2f1e6ee47a505c83cf7f284"
+    },
+    {
+      "origem": "minimo/Makefile",
+      "destino": "Makefile",
+      "papel": "Makefile com caminhos adaptados",
+      "sha256_origem": "52d2f8e24c676bd23c0a201353ee048621690a0e8d2ceb0fec30e0ec322538cb",
+      "sha256_destino": "692d8e471054bcb2e7827ee66e530f4c2bdff46669e11b6f20e29553f33f3eb5"
+    },
+    {
+      "origem": "minimo/ORIGEM.txt",
+      "destino": "docs/ORIGEM.txt",
+      "papel": "Auxiliar ou licenca preservada",
+      "sha256_origem": "de0f39c3c1d06f7c6de9bc4c947877daf8833c5be7ba4f01c39703630e913a6a",
+      "sha256_destino": "de0f39c3c1d06f7c6de9bc4c947877daf8833c5be7ba4f01c39703630e913a6a"
+    },
+    {
+      "origem": "minimo/cpswif_min.c",
+      "destino": "cpswif_min.c",
+      "papel": "C incluido por outro fonte",
+      "sha256_origem": "1f0e608ce75cf6c99726ff0d82c8f8370adb8c0e0916b25cabfe57f03b4cdbad",
+      "sha256_destino": "1f0e608ce75cf6c99726ff0d82c8f8370adb8c0e0916b25cabfe57f03b4cdbad"
+    },
+    {
+      "origem": "minimo/include/lwipopts.h",
+      "destino": "include/lwipopts.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "5020edaaaf79df71e6b48db6e48f960974e5f50f9194ec3c33dc350defb3baea",
+      "sha256_destino": "5020edaaaf79df71e6b48db6e48f960974e5f50f9194ec3c33dc350defb3baea"
+    },
+    {
+      "origem": "minimo/linker.ld",
+      "destino": "linker.ld",
+      "papel": "Script de link",
+      "sha256_origem": "6d04d025ea1779f5525c1eff36c38fa79dd64bb015b5736d5a836e314bfe6254",
+      "sha256_destino": "6d04d025ea1779f5525c1eff36c38fa79dd64bb015b5736d5a836e314bfe6254"
+    },
+    {
+      "origem": "minimo/main.c",
+      "destino": "main.c",
+      "papel": "Unidade compilada",
+      "sha256_origem": "c18498e4ba2cb5f5faa9ece01d5ac6c44ce4acc275e609ea8bce32e8c7397221",
+      "sha256_destino": "c18498e4ba2cb5f5faa9ece01d5ac6c44ce4acc275e609ea8bce32e8c7397221"
+    },
+    {
+      "origem": "minimo/mdio_min.c",
+      "destino": "mdio_min.c",
+      "papel": "Unidade compilada",
+      "sha256_origem": "c336d3fb9a91f31e6d2ebcc13efae91ccb642496cc7a3311e4418f7e63471bee",
+      "sha256_destino": "c336d3fb9a91f31e6d2ebcc13efae91ccb642496cc7a3311e4418f7e63471bee"
+    },
+    {
+      "origem": "minimo/mdio_min.h",
+      "destino": "mdio_min.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "aa85a28a00be62506812ba442f1a40c73f1e997d71307aa1a0e30bbd4ce35eab",
+      "sha256_destino": "aa85a28a00be62506812ba442f1a40c73f1e997d71307aa1a0e30bbd4ce35eab"
+    },
+    {
+      "origem": "minimo/net_stack.c",
+      "destino": "net_stack.c",
+      "papel": "Unidade compilada",
+      "sha256_origem": "5dddcc517f5b898a9f05089ab1d008add0fbe36eb285278dd2c6f4fa344130af",
+      "sha256_destino": "5dddcc517f5b898a9f05089ab1d008add0fbe36eb285278dd2c6f4fa344130af"
+    },
+    {
+      "origem": "minimo/network.h",
+      "destino": "network.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "0c56b718b3ca08c37b8b4cf3af8a1d0f3d34379eca07e7dd1770c2b18e245369",
+      "sha256_destino": "0c56b718b3ca08c37b8b4cf3af8a1d0f3d34379eca07e7dd1770c2b18e245369"
+    },
+    {
+      "origem": "minimo/phy_min.c",
+      "destino": "phy_min.c",
+      "papel": "Unidade compilada",
+      "sha256_origem": "db65c453988c436212c338bfa2ad05dd6e2af7f50de5084806f90ac495df71be",
+      "sha256_destino": "db65c453988c436212c338bfa2ad05dd6e2af7f50de5084806f90ac495df71be"
+    },
+    {
+      "origem": "minimo/phy_min.h",
+      "destino": "phy_min.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "b8c37f8502aef0ee6b68b00449d599f77952871c8b8656a6fe8f6150b976f951",
+      "sha256_destino": "b8c37f8502aef0ee6b68b00449d599f77952871c8b8656a6fe8f6150b976f951"
+    },
+    {
+      "origem": "minimo/platform.c",
+      "destino": "platform.c",
+      "papel": "Unidade compilada",
+      "sha256_origem": "b15d87787563637bc52aa8519da36bae1048c751af85131fd108c477612b4769",
+      "sha256_destino": "b15d87787563637bc52aa8519da36bae1048c751af85131fd108c477612b4769"
+    },
+    {
+      "origem": "minimo/platform.h",
+      "destino": "platform.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "3807310a2526d61fa0c73b0242028a200b5ef1aeba2ec8d76a8835cbd701bec0",
+      "sha256_destino": "3807310a2526d61fa0c73b0242028a200b5ef1aeba2ec8d76a8835cbd701bec0"
+    },
+    {
+      "origem": "minimo/runtime.c",
+      "destino": "runtime.c",
+      "papel": "Unidade compilada",
+      "sha256_origem": "97162861e113c8a35eed41062efce835747797445f1d6f8a8f0a98c495148844",
+      "sha256_destino": "97162861e113c8a35eed41062efce835747797445f1d6f8a8f0a98c495148844"
+    },
+    {
+      "origem": "minimo/startup.S",
+      "destino": "startup.S",
+      "papel": "Unidade compilada",
+      "sha256_origem": "34ec3d81b8abb4abe667728f91670e5741b391b8b7b2a74620e849e7a6f5deac",
+      "sha256_destino": "34ec3d81b8abb4abe667728f91670e5741b391b8b7b2a74620e849e7a6f5deac"
+    },
+    {
+      "origem": "minimo/testar_udp.py",
+      "destino": "tools/testar_udp.py",
+      "papel": "Auxiliar ou licenca preservada",
+      "sha256_origem": "fff08113ca2718c13e98a7294f1cab34b8d7ae8c761755201f4f9b6cd5674d7e",
+      "sha256_destino": "fff08113ca2718c13e98a7294f1cab34b8d7ae8c761755201f4f9b6cd5674d7e"
+    },
+    {
+      "origem": "mmc_lib/include/soc_AM335x.h",
+      "destino": "soc/soc_AM335x.h",
+      "papel": "Header acessado pelo compilador",
+      "sha256_origem": "d8bbde16619700e2ca69d00cc4ff25e9376539dcfad4ef6634cf3d35d13651a0",
+      "sha256_destino": "d8bbde16619700e2ca69d00cc4ff25e9376539dcfad4ef6634cf3d35d13651a0"
+    }
+  ],
+  "dependencias_externas_da_toolchain": [
+    "/usr/include/newlib/_ansi.h",
+    "/usr/include/newlib/_newlib_version.h",
+    "/usr/include/newlib/machine/_default_types.h",
+    "/usr/include/newlib/machine/_types.h",
+    "/usr/include/newlib/machine/ieeefp.h",
+    "/usr/include/newlib/newlib.h",
+    "/usr/include/newlib/string.h",
+    "/usr/include/newlib/strings.h",
+    "/usr/include/newlib/sys/_locale.h",
+    "/usr/include/newlib/sys/_types.h",
+    "/usr/include/newlib/sys/cdefs.h",
+    "/usr/include/newlib/sys/config.h",
+    "/usr/include/newlib/sys/features.h",
+    "/usr/include/newlib/sys/lock.h",
+    "/usr/include/newlib/sys/reent.h",
+    "/usr/include/newlib/sys/string.h",
+    "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdarg.h",
+    "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h",
+    "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
+  ]
+}

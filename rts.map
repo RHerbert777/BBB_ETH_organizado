@@ -1,0 +1,904 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+                              build/mdio_min.o (__aeabi_uidiv)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+                              /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+
+Allocating common symbols
+Common symbol       size              file
+
+current_iphdr_src   0x4               build/net_stack.o
+netif_list          0x4               build/net_stack.o
+cpdma_tx_bd         0x14              build/net_stack.o
+cpswportif          0x10              build/net_stack.o
+rxch                0x10              build/net_stack.o
+udp_pcbs            0x4               build/net_stack.o
+current_netif       0x4               build/net_stack.o
+net_tx_busy         0x4               build/net_stack.o
+current_iphdr_dest  0x4               build/net_stack.o
+net_tx_frames       0x4               build/net_stack.o
+free_head           0x4               build/net_stack.o
+net_rx_frames       0x4               build/net_stack.o
+current_header      0x4               build/net_stack.o
+txch                0x10              build/net_stack.o
+cpswNetIF           0x60              build/net_stack.o
+cpswinst            0x5c              build/net_stack.o
+cpdma_rx_bd         0x14              build/net_stack.o
+netif_default       0x4               build/net_stack.o
+ram_heap            0x8014            build/net_stack.o
+net_stage           0x4               build/main.o
+net_drops           0x4               build/net_stack.o
+cpswport            0x10              build/net_stack.o
+
+Discarded input sections
+
+ .text          0x00000000        0x0 build/startup.o
+ .data          0x00000000        0x0 build/startup.o
+ .bss           0x00000000        0x0 build/startup.o
+ .note.GNU-stack
+                0x00000000        0x0 build/startup.o
+ .text          0x00000000        0x0 build/main.o
+ .data          0x00000000        0x0 build/main.o
+ .bss           0x00000000        0x0 build/main.o
+ .comment       0x00000000       0x27 build/main.o
+ .text          0x00000000        0x0 build/platform.o
+ .data          0x00000000        0x0 build/platform.o
+ .bss           0x00000000        0x0 build/platform.o
+ .comment       0x00000000       0x27 build/platform.o
+ .text          0x00000000        0x0 build/runtime.o
+ .data          0x00000000        0x0 build/runtime.o
+ .bss           0x00000000        0x0 build/runtime.o
+ .text.memmove  0x00000000       0x50 build/runtime.o
+ .text.memcmp   0x00000000       0x44 build/runtime.o
+ .text.strlen   0x00000000       0x2c build/runtime.o
+ .comment       0x00000000       0x27 build/runtime.o
+ .text          0x00000000        0x0 build/net_stack.o
+ .data          0x00000000        0x0 build/net_stack.o
+ .bss           0x00000000        0x0 build/net_stack.o
+ .text.lwip_htons
+                0x00000000        0xc build/net_stack.o
+ .text.lwip_ntohs
+                0x00000000        0xc build/net_stack.o
+ .text.lwip_htonl
+                0x00000000        0x8 build/net_stack.o
+ .text.lwip_ntohl
+                0x00000000        0x8 build/net_stack.o
+ .text.mem_init
+                0x00000000       0x60 build/net_stack.o
+ .text.mem_calloc
+                0x00000000       0x34 build/net_stack.o
+ .text.lwip_init
+                0x00000000       0x64 build/net_stack.o
+ .text.memp_malloc
+                0x00000000       0x30 build/net_stack.o
+ .text.memp_free
+                0x00000000       0x1c build/net_stack.o
+ .text.netif_init
+                0x00000000        0x4 build/net_stack.o
+ .text.netif_add
+                0x00000000       0x98 build/net_stack.o
+ .text.netif_set_addr
+                0x00000000       0x28 build/net_stack.o
+ .text.netif_remove
+                0x00000000       0x74 build/net_stack.o
+ .text.netif_find
+                0x00000000       0x70 build/net_stack.o
+ .text.netif_set_ipaddr
+                0x00000000       0x10 build/net_stack.o
+ .text.netif_set_gw
+                0x00000000       0x10 build/net_stack.o
+ .text.netif_set_netmask
+                0x00000000       0x10 build/net_stack.o
+ .text.netif_set_default
+                0x00000000       0x10 build/net_stack.o
+ .text.netif_set_down
+                0x00000000       0x14 build/net_stack.o
+ .text.netif_set_link_down
+                0x00000000       0x14 build/net_stack.o
+ .text.pbuf_clen
+                0x00000000       0x2c build/net_stack.o
+ .text.pbuf_ref
+                0x00000000       0x14 build/net_stack.o
+ .text.pbuf_cat
+                0x00000000       0x50 build/net_stack.o
+ .text.pbuf_dechain
+                0x00000000       0x54 build/net_stack.o
+ .text.pbuf_copy_partial
+                0x00000000       0x18 build/net_stack.o
+ .text.pbuf_take
+                0x00000000       0x80 build/net_stack.o
+ .text.pbuf_coalesce
+                0x00000000       0xd0 build/net_stack.o
+ .text.pbuf_get_at
+                0x00000000       0x38 build/net_stack.o
+ .text.pbuf_memcmp
+                0x00000000       0xb8 build/net_stack.o
+ .text.pbuf_memfind
+                0x00000000       0x74 build/net_stack.o
+ .text.pbuf_strstr
+                0x00000000       0x94 build/net_stack.o
+ .text.udp_connect
+                0x00000000       0x98 build/net_stack.o
+ .text.udp_disconnect
+                0x00000000       0x1c build/net_stack.o
+ .text.udp_remove
+                0x00000000       0x74 build/net_stack.o
+ .text.inet_chksum_pseudo_partial
+                0x00000000       0xfc build/net_stack.o
+ .text.inet_chksum
+                0x00000000       0x14 build/net_stack.o
+ .text.udp_send
+                0x00000000       0x50 build/net_stack.o
+ .text.icmp_dest_unreach
+                0x00000000        0x4 build/net_stack.o
+ .text.ip_output
+                0x00000000       0x60 build/net_stack.o
+ .text.ip4_addr_isbroadcast
+                0x00000000       0x60 build/net_stack.o
+ .text.ip4_addr_netmask_valid
+                0x00000000       0x60 build/net_stack.o
+ .text.ipaddr_aton
+                0x00000000      0x1a4 build/net_stack.o
+ .text.ipaddr_addr
+                0x00000000       0x24 build/net_stack.o
+ .text.ipaddr_ntoa_r
+                0x00000000      0x10c build/net_stack.o
+ .text.ipaddr_ntoa
+                0x00000000       0x10 build/net_stack.o
+ .text.etharp_find_addr
+                0x00000000       0x60 build/net_stack.o
+ .text.netif_set_up
+                0x00000000       0x28 build/net_stack.o
+ .text.netif_set_link_up
+                0x00000000       0x28 build/net_stack.o
+ .text.cpswif_link_status
+                0x00000000       0x2c build/net_stack.o
+ .text.minimal_cpsw_poll
+                0x00000000       0x68 build/net_stack.o
+ .bss.str.2     0x00000000       0x10 build/net_stack.o
+ .rodata.ip_addr_broadcast
+                0x00000000        0x4 build/net_stack.o
+ .rodata.ip_addr_any
+                0x00000000        0x4 build/net_stack.o
+ .comment       0x00000000       0x27 build/net_stack.o
+ .data          0x00000000        0x0 build/eth.o
+ .bss           0x00000000        0x0 build/eth.o
+ .text          0x00000000        0x0 build/eth_hwif.o
+ .data          0x00000000        0x0 build/eth_hwif.o
+ .bss           0x00000000        0x0 build/eth_hwif.o
+ .text.CPSWSlGigModeForceEnable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWSlControlExtEnable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWSlGigModeForceDisable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWSlMACStatusGet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWSlRxMaxLenSet
+                0x00000000        0x8 build/eth_hwif.o
+ .text.CPSWSlGMIIEnable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWWrControlRegReset
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWWrCoreIntDisable
+                0x00000000       0x1c build/eth_hwif.o
+ .text.CPSWWrCoreIntStatusGet
+                0x00000000       0x18 build/eth_hwif.o
+ .text.CPSWWrRGMIIStatusGet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWALEAgeOut
+                0x00000000       0x20 build/eth_hwif.o
+ .text.CPSWALEBroadcastRateLimitSet
+                0x00000000       0x20 build/eth_hwif.o
+ .text.CPSWALEMulticastRateLimitSet
+                0x00000000       0x20 build/eth_hwif.o
+ .text.CPSWALEVIDIngressCheckSet
+                0x00000000       0x14 build/eth_hwif.o
+ .text.CPSWALEVLANAwareClear
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALERateLimitTXMode
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALERateLimitRXMode
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALERateLimitEnable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALERateLimitDisable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALEAUTHModeSet
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALEAUTHModeClear
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALEPrescaleGet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWALEPrescaleSet
+                0x00000000       0x14 build/eth_hwif.o
+ .text.CPSWALEUnknownUntaggedEgressSet
+                0x00000000       0x1c build/eth_hwif.o
+ .text.CPSWALEUnknownRegFloodMaskSet
+                0x00000000       0x1c build/eth_hwif.o
+ .text.CPSWALEUnknownUnRegFloodMaskSet
+                0x00000000       0x1c build/eth_hwif.o
+ .text.CPSWALEUnknownMemberListSet
+                0x00000000       0x1c build/eth_hwif.o
+ .text.CPSWALEBypassEnable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWALEBypassDisable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWRxFlowControlEnable
+                0x00000000       0x14 build/eth_hwif.o
+ .text.CPSWRxFlowControlDisable
+                0x00000000       0x14 build/eth_hwif.o
+ .text.CPSWSoftwareIdleEnable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWSoftwareIdleDisable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWVLANAwareEnable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWVLANAwareDisable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWStatisticsGet
+                0x00000000        0x8 build/eth_hwif.o
+ .text.CPSWCPDMATxIntDisable
+                0x00000000       0x14 build/eth_hwif.o
+ .text.CPSWCPDMARxIntDisable
+                0x00000000       0x14 build/eth_hwif.o
+ .text.CPSWCPDMANumFreeBufSet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWCPDMAStatusGet
+                0x00000000       0x14 build/eth_hwif.o
+ .text.CPSWCPDMAConfig
+                0x00000000        0x8 build/eth_hwif.o
+ .text.CPSWCPDMACmdIdleEnable
+                0x00000000       0x20 build/eth_hwif.o
+ .text.CPSWCPDMACmdIdleDisable
+                0x00000000       0x10 build/eth_hwif.o
+ .text.CPSWCPDMARxBufOffsetSet
+                0x00000000        0x8 build/eth_hwif.o
+ .text.CPSWCPDMATxIntStatRawGet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWCPDMATxIntStatMaskedGet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWCPDMARxIntStatRawGet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWCPDMARxIntStatMaskedGet
+                0x00000000        0xc build/eth_hwif.o
+ .text.CPSWContextSave
+                0x00000000      0x188 build/eth_hwif.o
+ .text.CPSWContextRestore
+                0x00000000      0x190 build/eth_hwif.o
+ .comment       0x00000000       0x27 build/eth_hwif.o
+ .text          0x00000000        0x0 build/mdio_min.o
+ .data          0x00000000        0x0 build/mdio_min.o
+ .bss           0x00000000        0x0 build/mdio_min.o
+ .text.MDIOPhyRegWrite
+                0x00000000       0x4c build/mdio_min.o
+ .text.MDIOContextSave
+                0x00000000        0xc build/mdio_min.o
+ .text.MDIOContextRestore
+                0x00000000        0xc build/mdio_min.o
+ .comment       0x00000000       0x27 build/mdio_min.o
+ .text          0x00000000        0x0 build/phy_min.o
+ .data          0x00000000        0x0 build/phy_min.o
+ .bss           0x00000000        0x0 build/phy_min.o
+ .comment       0x00000000       0x27 build/phy_min.o
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ram              0x80000000         0x08000000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+
+.text           0x80000000     0x533c
+ *(.text.boot)
+ .text.boot     0x80000000      0x168 build/startup.o
+                0x80000000                _start
+                0x80000180                        . = ALIGN (0x20)
+ *fill*         0x80000168       0x18 
+ *(.vectors)
+ .vectors       0x80000180       0x80 build/startup.o
+ *(.text*)
+ .text.udp_echo
+                0x80000200      0x108 build/main.o
+ .text.startup.main
+                0x80000308      0x1cc build/main.o
+                0x80000308                main
+ .text.require_clear
+                0x800004d4      0x134 build/platform.o
+ .text.serial_puts
+                0x80000608       0x4c build/platform.o
+                0x80000608                serial_puts
+ .text.serial_hex
+                0x80000654       0x44 build/platform.o
+                0x80000654                serial_hex
+ .text.platform_init
+                0x80000698      0x2f0 build/platform.o
+                0x80000698                platform_init
+ .text.millis   0x80000988       0x64 build/platform.o
+                0x80000988                millis
+ .text.tim_delay
+                0x800009ec       0xa4 build/platform.o
+                0x800009ec                tim_delay
+ .text.fault_report
+                0x80000a90       0x94 build/platform.o
+                0x80000a90                fault_report
+ .text.memcpy   0x80000b24       0x24 build/runtime.o
+                0x80000b24                memcpy
+ .text.memset   0x80000b48       0x24 build/runtime.o
+                0x80000b48                memset
+ .text.ConsolePrintf
+                0x80000b6c      0x2b8 build/runtime.o
+                0x80000b6c                ConsolePrintf
+ .text.lwip_standard_chksum
+                0x80000e24       0xa4 build/net_stack.o
+ .text.pbuf_copy_partial.part.0
+                0x80000ec8       0x94 build/net_stack.o
+ .text.mem_free
+                0x80000f5c       0xe0 build/net_stack.o
+                0x80000f5c                mem_free
+ .text.pbuf_free.part.0
+                0x8000103c       0x94 build/net_stack.o
+ .text.free_entry
+                0x800010d0       0x8c build/net_stack.o
+ .text.find_entry
+                0x8000115c      0x17c build/net_stack.o
+ .text.mem_trim
+                0x800012d8      0x144 build/net_stack.o
+                0x800012d8                mem_trim
+ .text.mem_malloc
+                0x8000141c      0x154 build/net_stack.o
+                0x8000141c                mem_malloc
+ .text.memp_init
+                0x80001570       0x90 build/net_stack.o
+                0x80001570                memp_init
+ .text.pbuf_alloc
+                0x80001600      0x1b8 build/net_stack.o
+                0x80001600                pbuf_alloc
+ .text.pbuf_realloc
+                0x800017b8       0xe0 build/net_stack.o
+                0x800017b8                pbuf_realloc
+ .text.pbuf_header
+                0x80001898       0xbc build/net_stack.o
+                0x80001898                pbuf_header
+ .text.pbuf_free
+                0x80001954        0xc build/net_stack.o
+                0x80001954                pbuf_free
+ .text.pbuf_chain
+                0x80001960       0x68 build/net_stack.o
+                0x80001960                pbuf_chain
+ .text.pbuf_copy
+                0x800019c8      0x178 build/net_stack.o
+                0x800019c8                pbuf_copy
+ .text.udp_bind
+                0x80001b40      0x118 build/net_stack.o
+                0x80001b40                udp_bind
+ .text.udp_recv
+                0x80001c58        0xc build/net_stack.o
+                0x80001c58                udp_recv
+ .text.udp_new  0x80001c64       0x40 build/net_stack.o
+                0x80001c64                udp_new
+ .text.inet_chksum_pseudo
+                0x80001ca4       0xc4 build/net_stack.o
+                0x80001ca4                inet_chksum_pseudo
+ .text.inet_chksum_pbuf
+                0x80001d68       0x84 build/net_stack.o
+                0x80001d68                inet_chksum_pbuf
+ .text.icmp_input
+                0x80001dec      0x270 build/net_stack.o
+                0x80001dec                icmp_input
+ .text.ip_route
+                0x8000205c       0x68 build/net_stack.o
+                0x8000205c                ip_route
+ .text.ip_output_if
+                0x800020c4      0x180 build/net_stack.o
+                0x800020c4                ip_output_if
+ .text.udp_sendto_if
+                0x80002244      0x190 build/net_stack.o
+                0x80002244                udp_sendto_if
+ .text.udp_sendto
+                0x800023d4       0x50 build/net_stack.o
+                0x800023d4                udp_sendto
+ .text.icmp_send_response.constprop.0
+                0x80002424       0xe8 build/net_stack.o
+ .text.udp_input
+                0x8000250c      0x310 build/net_stack.o
+                0x8000250c                udp_input
+ .text.ip_input
+                0x8000281c      0x2d4 build/net_stack.o
+                0x8000281c                ip_input
+ .text.etharp_tmr
+                0x80002af0       0x70 build/net_stack.o
+                0x80002af0                etharp_tmr
+ .text.etharp_request
+                0x80002b60      0x100 build/net_stack.o
+                0x80002b60                etharp_request
+ .text.etharp_query
+                0x80002c60      0x234 build/net_stack.o
+                0x80002c60                etharp_query
+ .text.etharp_output
+                0x80002e94      0x1fc build/net_stack.o
+                0x80002e94                etharp_output
+ .text.ethernet_input
+                0x80003090      0x334 build/net_stack.o
+                0x80003090                ethernet_input
+ .text.cpswif_init
+                0x800033c4      0x4c4 build/net_stack.o
+                0x800033c4                cpswif_init
+ .text.eth0_rx_isr
+                0x80003888      0x19c build/net_stack.o
+                0x80003888                eth0_rx_isr
+ .text.eth0_tx_isr
+                0x80003a24       0x68 build/net_stack.o
+                0x80003a24                eth0_tx_isr
+ .text.cpswif_output
+                0x80003a8c      0x11c build/net_stack.o
+ .text.network_init
+                0x80003ba8      0x234 build/net_stack.o
+                0x80003ba8                network_init
+ .text.network_poll
+                0x80003ddc       0x68 build/net_stack.o
+                0x80003ddc                network_poll
+ .text.network_arp_tick
+                0x80003e44        0x4 build/net_stack.o
+                0x80003e44                network_arp_tick
+ .text          0x80003e48       0xd4 build/eth.o
+                0x80003e48                eth_init
+                0x80003f0c                read_reg
+ .text.MACAddrGet
+                0x80003f1c       0x74 build/eth_hwif.o
+                0x80003f1c                MACAddrGet
+ .text.CPSWSSReset
+                0x80003f90       0x1c build/eth_hwif.o
+                0x80003f90                CPSWSSReset
+ .text.CPSWSlTransferModeSet
+                0x80003fac       0x1c build/eth_hwif.o
+                0x80003fac                CPSWSlTransferModeSet
+ .text.CPSWSlReset
+                0x80003fc8       0x1c build/eth_hwif.o
+                0x80003fc8                CPSWSlReset
+ .text.CPSWSlRGMIIEnable
+                0x80003fe4       0x14 build/eth_hwif.o
+                0x80003fe4                CPSWSlRGMIIEnable
+ .text.CPSWWrReset
+                0x80003ff8       0x1c build/eth_hwif.o
+                0x80003ff8                CPSWWrReset
+ .text.CPSWWrCoreIntEnable
+                0x80004014       0x1c build/eth_hwif.o
+                0x80004014                CPSWWrCoreIntEnable
+ .text.CPSWALEInit
+                0x80004030        0xc build/eth_hwif.o
+                0x80004030                CPSWALEInit
+ .text.CPSWALEPortStateSet
+                0x8000403c       0x20 build/eth_hwif.o
+                0x8000403c                CPSWALEPortStateSet
+ .text.CPSWALEVLANAwareSet
+                0x8000405c       0x10 build/eth_hwif.o
+                0x8000405c                CPSWALEVLANAwareSet
+ .text.CPSWALETableEntrySet
+                0x8000406c       0x24 build/eth_hwif.o
+                0x8000406c                CPSWALETableEntrySet
+ .text.CPSWALETableEntryGet
+                0x80004090       0x20 build/eth_hwif.o
+                0x80004090                CPSWALETableEntryGet
+ .text.CPSWStatisticsEnable
+                0x800040b0        0xc build/eth_hwif.o
+                0x800040b0                CPSWStatisticsEnable
+ .text.CPSWPortSrcAddrSet
+                0x800040bc       0x34 build/eth_hwif.o
+                0x800040bc                CPSWPortSrcAddrSet
+ .text.CPSWHostPortDualMacModeSet
+                0x800040f0       0x1c build/eth_hwif.o
+                0x800040f0                CPSWHostPortDualMacModeSet
+ .text.CPSWPortVLANConfig
+                0x8000410c       0x10 build/eth_hwif.o
+                0x8000410c                CPSWPortVLANConfig
+ .text.ethDMA_reset
+                0x8000411c       0x40 build/eth_hwif.o
+                0x8000411c                ethDMA_reset
+ .text.ethDMA_TxIntEnab
+                0x8000415c       0x14 build/eth_hwif.o
+                0x8000415c                ethDMA_TxIntEnab
+ .text.ethDMA_RxIntEnab
+                0x80004170       0x14 build/eth_hwif.o
+                0x80004170                ethDMA_RxIntEnab
+ .text.ethDMA_TxEnab
+                0x80004184        0xc build/eth_hwif.o
+                0x80004184                ethDMA_TxEnab
+ .text.ethDMA_RxEnab
+                0x80004190        0xc build/eth_hwif.o
+                0x80004190                ethDMA_RxEnab
+ .text.ethDMA_TxHdrDescPWr
+                0x8000419c        0xc build/eth_hwif.o
+                0x8000419c                ethDMA_TxHdrDescPWr
+ .text.ethDMA_RxHdrDescPWr
+                0x800041a8        0xc build/eth_hwif.o
+                0x800041a8                ethDMA_RxHdrDescPWr
+ .text.ethDMA_EOIVecWr
+                0x800041b4        0x8 build/eth_hwif.o
+                0x800041b4                ethDMA_EOIVecWr
+ .text.ethDMA_TxCPWr
+                0x800041bc        0xc build/eth_hwif.o
+                0x800041bc                ethDMA_TxCPWr
+ .text.ethDMA_RxCPWr
+                0x800041c8        0xc build/eth_hwif.o
+                0x800041c8                ethDMA_RxCPWr
+ .text.mdio_wait_idle
+                0x800041d4       0x68 build/mdio_min.o
+ .text.MDIOPhyRegRead
+                0x8000423c       0x7c build/mdio_min.o
+                0x8000423c                MDIOPhyRegRead
+ .text.minimal_mdio_write
+                0x800042b8       0x4c build/mdio_min.o
+                0x800042b8                minimal_mdio_write
+ .text.MDIOPhyAliveStatusGet
+                0x80004304        0x8 build/mdio_min.o
+                0x80004304                MDIOPhyAliveStatusGet
+ .text.MDIOPhyLinkStatusGet
+                0x8000430c        0x8 build/mdio_min.o
+                0x8000430c                MDIOPhyLinkStatusGet
+ .text.MDIOInit
+                0x80004314       0x30 build/mdio_min.o
+                0x80004314                MDIOInit
+ .text.resolve_mode
+                0x80004344      0x1bc build/phy_min.o
+ .text.dump_registers
+                0x80004500       0xc4 build/phy_min.o
+ .text.minimal_phy_link_status
+                0x800045c4       0x68 build/phy_min.o
+                0x800045c4                minimal_phy_link_status
+ .text.minimal_phy_init
+                0x8000462c      0x464 build/phy_min.o
+                0x8000462c                minimal_phy_init
+ .text          0x80004a90      0x278 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+                0x80004a90                __udivsi3
+                0x80004a90                __aeabi_uidiv
+                0x80004cec                __aeabi_uidivmod
+ .text          0x80004d08        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+                0x80004d08                __aeabi_ldiv0
+                0x80004d08                __aeabi_idiv0
+ *(.rodata*)
+ .rodata.udp_echo.str1.4
+                0x80004d0c      0x5dc build/main.o
+                                 0x17 (size before relaxing)
+ .rodata.main.str1.4
+                0x800052e8      0x186 build/main.o
+ .rodata.require_clear.str1.4
+                0x800052e8       0x27 build/platform.o
+ .rodata.serial_puts.str1.4
+                0x800052e8        0x7 build/platform.o
+ .rodata.platform_init.str1.4
+                0x800052e8       0x94 build/platform.o
+ .rodata.fault_report.str1.4
+                0x800052e8       0x7e build/platform.o
+ .rodata.ConsolePrintf.str1.4
+                0x800052e8        0xa build/runtime.o
+ .rodata.cpswif_init.str1.4
+                0x800052e8       0x2f build/net_stack.o
+ .rodata.network_init.str1.4
+                0x800052e8       0x36 build/net_stack.o
+ .rodata.digits.0
+                0x800052e8       0x11 build/net_stack.o
+ *fill*         0x800052f9        0x3 
+ .rodata.ethzero
+                0x800052fc        0x6 build/net_stack.o
+                0x800052fc                ethzero
+ *fill*         0x80005302        0x2 
+ .rodata.ethbroadcast
+                0x80005304        0x6 build/net_stack.o
+                0x80005304                ethbroadcast
+ *fill*         0x8000530a        0x2 
+ .rodata.memp_num
+                0x8000530c        0x8 build/net_stack.o
+ .rodata.memp_sizes
+                0x80005314        0x8 build/net_stack.o
+ .rodata.mdio_wait_idle.str1.4
+                0x8000531c       0x2d build/mdio_min.o
+ .rodata.dump_registers.str1.4
+                0x8000531c       0x15 build/phy_min.o
+ .rodata.minimal_phy_init.str1.4
+                0x8000531c      0x21f build/phy_min.o
+ .rodata.str1.4
+                0x8000531c       0x1c build/phy_min.o
+ .rodata        0x8000531c       0x20 build/phy_min.o
+
+.glue_7         0x8000533c        0x0
+ .glue_7        0x8000533c        0x0 linker stubs
+
+.glue_7t        0x8000533c        0x0
+ .glue_7t       0x8000533c        0x0 linker stubs
+
+.vfp11_veneer   0x8000533c        0x0
+ .vfp11_veneer  0x8000533c        0x0 linker stubs
+
+.v4_bx          0x8000533c        0x0
+ .v4_bx         0x8000533c        0x0 linker stubs
+
+.iplt           0x8000533c        0x0
+ .iplt          0x8000533c        0x0 build/startup.o
+
+.rel.dyn        0x8000533c        0x0
+ .rel.iplt      0x8000533c        0x0 build/startup.o
+
+.data           0x8000533c        0x4
+ *(.data*)
+ .data.boot     0x8000533c        0x4 build/startup.o
+                0x8000533c                boot_sctlr_before
+
+.igot.plt       0x80005340        0x0
+ .igot.plt      0x80005340        0x0 build/startup.o
+
+.bss            0x80005340     0xf488
+                0x80005340                        __bss_start__ = .
+ *(.bss*)
+ .bss.udp_errors
+                0x80005340        0x4 build/main.o
+ .bss.udp_replied
+                0x80005344        0x4 build/main.o
+ .bss.udp_received
+                0x80005348        0x4 build/main.o
+ .bss.milliseconds
+                0x8000534c        0x4 build/platform.o
+ .bss.remainder_ticks
+                0x80005350        0x4 build/platform.o
+ .bss.last_ticks
+                0x80005354        0x4 build/platform.o
+ .bss.inst_init_flag.1
+                0x80005358        0x4 build/net_stack.o
+ .bss.netifnum.3
+                0x8000535c        0x1 build/net_stack.o
+ *fill*         0x8000535d        0x3 
+ .bss.minimal_rx_buffer
+                0x80005360      0x600 build/net_stack.o
+ .bss.minimal_tx_active
+                0x80005960        0x4 build/net_stack.o
+ .bss.minimal_tx_buffer
+                0x80005964      0x600 build/net_stack.o
+ .bss.cpsw_inst_data
+                0x80005f64       0x5c build/net_stack.o
+ .bss.etharp_cached_entry
+                0x80005fc0        0x1 build/net_stack.o
+ *fill*         0x80005fc1        0x3 
+ .bss.arp_table
+                0x80005fc4       0xa0 build/net_stack.o
+ .bss.ip_id     0x80006064        0x2 build/net_stack.o
+ *fill*         0x80006066        0x2 
+ .bss.memp_memory
+                0x80006068     0x65c3 build/net_stack.o
+ *fill*         0x8000c62b        0x1 
+ .bss.memp_tab  0x8000c62c       0x10 build/net_stack.o
+ .bss.lfree     0x8000c63c        0x4 build/net_stack.o
+ .bss.ram_end   0x8000c640        0x4 build/net_stack.o
+ .bss.ram       0x8000c644        0x4 build/net_stack.o
+ .bss.minimal_port
+                0x8000c648       0x10 build/net_stack.o
+ *(COMMON)
+ COMMON         0x8000c658        0x4 build/main.o
+                0x8000c658                net_stage
+ COMMON         0x8000c65c     0x8168 build/net_stack.o
+                0x8000c65c                current_iphdr_src
+                0x8000c660                netif_list
+                0x8000c664                cpdma_tx_bd
+                0x8000c678                cpswportif
+                0x8000c688                rxch
+                0x8000c698                udp_pcbs
+                0x8000c69c                current_netif
+                0x8000c6a0                net_tx_busy
+                0x8000c6a4                current_iphdr_dest
+                0x8000c6a8                net_tx_frames
+                0x8000c6ac                free_head
+                0x8000c6b0                net_rx_frames
+                0x8000c6b4                current_header
+                0x8000c6b8                txch
+                0x8000c6c8                cpswNetIF
+                0x8000c728                cpswinst
+                0x8000c784                cpdma_rx_bd
+                0x8000c798                netif_default
+                0x8000c79c                ram_heap
+                0x800147b0                net_drops
+                0x800147b4                cpswport
+                0x800147c8                        . = ALIGN (0x8)
+ *fill*         0x800147c4        0x4 
+                0x800147c8                        __bss_end__ = .
+
+.stacks         0x800147c8    0x19000
+                0x800157c8                        . = (. + 0x1000)
+ *fill*         0x800147c8     0x1000 
+                0x800157c8                        __svc_stack_top = .
+                0x800197c8                        . = (. + 0x4000)
+ *fill*         0x800157c8     0x4000 
+                0x800197c8                        __irq_stack_top = .
+                0x8001b7c8                        . = (. + 0x2000)
+ *fill*         0x800197c8     0x2000 
+                0x8001b7c8                        __abt_stack_top = .
+                0x8001d7c8                        . = (. + 0x2000)
+ *fill*         0x8001b7c8     0x2000 
+                0x8001d7c8                        __und_stack_top = .
+                0x8002d7c8                        . = (. + 0x10000)
+ *fill*         0x8001d7c8    0x10000 
+                0x8002d7c8                        __sys_stack_top = .
+
+/DISCARD/
+ *(.comment*)
+ *(.note*)
+ *(.ARM.exidx*)
+ *(.ARM.extab*)
+                0x00000001                        ASSERT ((__sys_stack_top < (ORIGIN (ram) + LENGTH (ram))), RAM overflow)
+LOAD build/startup.o
+LOAD build/main.o
+LOAD build/platform.o
+LOAD build/runtime.o
+LOAD build/net_stack.o
+LOAD build/eth.o
+LOAD build/eth_hwif.o
+LOAD build/mdio_min.o
+LOAD build/phy_min.o
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a
+OUTPUT(rts.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x31
+ .ARM.attributes
+                0x00000000       0x25 build/startup.o
+ .ARM.attributes
+                0x00000025       0x2f build/main.o
+ .ARM.attributes
+                0x00000054       0x2f build/platform.o
+ .ARM.attributes
+                0x00000083       0x2f build/runtime.o
+ .ARM.attributes
+                0x000000b2       0x2f build/net_stack.o
+ .ARM.attributes
+                0x000000e1       0x1f build/eth.o
+ .ARM.attributes
+                0x00000100       0x2f build/eth_hwif.o
+ .ARM.attributes
+                0x0000012f       0x2f build/mdio_min.o
+ .ARM.attributes
+                0x0000015e       0x2f build/phy_min.o
+ .ARM.attributes
+                0x0000018d       0x1f /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x000001ac       0x1f /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_line     0x00000000     0x8432
+ .debug_line    0x00000000       0xd0 build/startup.o
+ .debug_line    0x000000d0      0x2e5 build/main.o
+ .debug_line    0x000003b5      0x9a3 build/platform.o
+ .debug_line    0x00000d58      0x581 build/runtime.o
+ .debug_line    0x000012d9     0x5505 build/net_stack.o
+ .debug_line    0x000067de       0x84 build/eth.o
+ .debug_line    0x00006862      0xfdc build/eth_hwif.o
+ .debug_line    0x0000783e      0x2ca build/mdio_min.o
+ .debug_line    0x00007b08      0x877 build/phy_min.o
+ .debug_line    0x0000837f       0x69 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .debug_line    0x000083e8       0x4a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0xe1
+ .debug_line_str
+                0x00000000       0xe1 build/startup.o
+                                 0x3c (size before relaxing)
+ .debug_line_str
+                0x000000e1       0x40 build/eth.o
+ .debug_line_str
+                0x000000e1       0x97 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x000000e1       0x97 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_info     0x00000000     0xaedc
+ .debug_info    0x00000000       0x23 build/startup.o
+ .debug_info    0x00000023      0x74a build/main.o
+ .debug_info    0x0000076d      0x8f3 build/platform.o
+ .debug_info    0x00001060      0x4e2 build/runtime.o
+ .debug_info    0x00001542     0x706c build/net_stack.o
+ .debug_info    0x000085ae       0x25 build/eth.o
+ .debug_info    0x000085d3     0x1321 build/eth_hwif.o
+ .debug_info    0x000098f4      0x510 build/mdio_min.o
+ .debug_info    0x00009e04     0x105e build/phy_min.o
+ .debug_info    0x0000ae62       0x3e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000aea0       0x3c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000     0x1678
+ .debug_abbrev  0x00000000       0x12 build/startup.o
+ .debug_abbrev  0x00000012      0x21f build/main.o
+ .debug_abbrev  0x00000231      0x2a7 build/platform.o
+ .debug_abbrev  0x000004d8      0x20f build/runtime.o
+ .debug_abbrev  0x000006e7      0x7dc build/net_stack.o
+ .debug_abbrev  0x00000ec3       0x14 build/eth.o
+ .debug_abbrev  0x00000ed7      0x2ac build/eth_hwif.o
+ .debug_abbrev  0x00001183      0x1e4 build/mdio_min.o
+ .debug_abbrev  0x00001367      0x2c3 build/phy_min.o
+ .debug_abbrev  0x0000162a       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00001652       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000      0x740
+ .debug_aranges
+                0x00000000       0x28 build/startup.o
+ .debug_aranges
+                0x00000028       0x28 build/main.o
+ .debug_aranges
+                0x00000050       0x50 build/platform.o
+ .debug_aranges
+                0x000000a0       0x48 build/runtime.o
+ .debug_aranges
+                0x000000e8      0x2e8 build/net_stack.o
+ .debug_aranges
+                0x000003d0       0x20 build/eth.o
+ .debug_aranges
+                0x000003f0      0x278 build/eth_hwif.o
+ .debug_aranges
+                0x00000668       0x60 build/mdio_min.o
+ .debug_aranges
+                0x000006c8       0x38 build/phy_min.o
+ .debug_aranges
+                0x00000700       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000720       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000     0x1e5d
+ .debug_str     0x00000000     0x1e5d build/startup.o
+                                 0x48 (size before relaxing)
+ .debug_str     0x00001e5d      0x474 build/main.o
+ .debug_str     0x00001e5d      0x2f9 build/platform.o
+ .debug_str     0x00001e5d      0x29c build/runtime.o
+ .debug_str     0x00001e5d     0x1478 build/net_stack.o
+ .debug_str     0x00001e5d       0x4c build/eth.o
+ .debug_str     0x00001e5d      0xad5 build/eth_hwif.o
+ .debug_str     0x00001e5d      0x348 build/mdio_min.o
+ .debug_str     0x00001e5d      0x3a9 build/phy_min.o
+ .debug_str     0x00001e5d       0xbe /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)
+ .debug_str     0x00001e5d       0xbf /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_dvmd_tls.o)
+
+.debug_rnglists
+                0x00000000      0xda9
+ .debug_rnglists
+                0x00000000       0x1b build/startup.o
+ .debug_rnglists
+                0x0000001b       0x2d build/main.o
+ .debug_rnglists
+                0x00000048      0x1be build/platform.o
+ .debug_rnglists
+                0x00000206       0x82 build/runtime.o
+ .debug_rnglists
+                0x00000288      0x7b3 build/net_stack.o
+ .debug_rnglists
+                0x00000a3b      0x20a build/eth_hwif.o
+ .debug_rnglists
+                0x00000c45       0x67 build/mdio_min.o
+ .debug_rnglists
+                0x00000cac       0xfd build/phy_min.o
+
+.debug_loclists
+                0x00000000     0x66c1
+ .debug_loclists
+                0x00000000      0x1f7 build/main.o
+ .debug_loclists
+                0x000001f7      0x3ea build/platform.o
+ .debug_loclists
+                0x000005e1      0x42d build/runtime.o
+ .debug_loclists
+                0x00000a0e     0x4853 build/net_stack.o
+ .debug_loclists
+                0x00005261      0x584 build/eth_hwif.o
+ .debug_loclists
+                0x000057e5      0x427 build/mdio_min.o
+ .debug_loclists
+                0x00005c0c      0xab5 build/phy_min.o
+
+.debug_frame    0x00000000     0x1308
+ .debug_frame   0x00000000       0x6c build/main.o
+ .debug_frame   0x0000006c       0xac build/platform.o
+ .debug_frame   0x00000118       0xa4 build/runtime.o
+ .debug_frame   0x000001bc      0xa6c build/net_stack.o
+ .debug_frame   0x00000c28      0x4ec build/eth_hwif.o
+ .debug_frame   0x00001114       0xf8 build/mdio_min.o
+ .debug_frame   0x0000120c       0xdc build/phy_min.o
+ .debug_frame   0x000012e8       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-a/nofp/libgcc.a(_udivsi3.o)

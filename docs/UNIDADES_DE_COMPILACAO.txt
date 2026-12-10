@@ -1,0 +1,31 @@
+UNIDADES DE COMPILACAO (cada linha gera um objeto):
+startup.S -> build/startup.o
+main.c -> build/main.o
+platform.c -> build/platform.o
+runtime.c -> build/runtime.o
+net_stack.c -> build/net_stack.o
+drivers/eth.s -> build/eth.o
+drivers_C/eth_hwif.c -> build/eth_hwif.o
+mdio_min.c -> build/mdio_min.o
+phy_min.c -> build/phy_min.o
+
+ARQUIVOS .C INCLUIDOS POR OUTRO .C (nao compilar outra vez):
+cpswif_min.c
+lwip/src/core/def.c
+lwip/src/core/init.c
+lwip/src/core/ipv4/icmp.c
+lwip/src/core/ipv4/inet.c
+lwip/src/core/ipv4/inet_chksum.c
+lwip/src/core/ipv4/ip.c
+lwip/src/core/ipv4/ip_addr.c
+lwip/src/core/mem.c
+lwip/src/core/memp.c
+lwip/src/core/netif.c
+lwip/src/core/pbuf.c
+lwip/src/core/udp.c
+lwip/src/netif/etharp.c
+
+net_stack.c agrega partes do lwIP e cpswif_min.c por #include.
+O link ainda usa -lgcc; auxiliares da toolchain nao foram copiados para o projeto.
+Esta lista nao significa que todas as funcoes desses fontes entram no binario.
+O linker elimina secoes nao utilizadas com --gc-sections.

@@ -1,0 +1,5 @@
+Base: https://github.com/ddlawrence/BBB_ETH (TI StarterWare + lwIP).
+Este diretorio e uma variante de diagnostico focada em ICMP echo e UDP echo.
+Os cabecalhos e drivers de hardware usados pelo Makefile continuam sendo
+lidos do clone BBB_ETH um nivel acima. Nao usa os objetos precompilados obj/.
+Atribuicoes/licencas dos fontes derivados estao preservadas nos arquivos.
